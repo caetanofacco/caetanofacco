@@ -23,4 +23,3 @@ Meu nome é Caetano Facco da Rosa.
 ## 🌐 Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caetanofdr-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caetanofdr/)
-[![Lattes](https://img.shields.io/badge/Currículo-Lattes-0033a0?style=flat&logo=academia&logoColor=white)](https://lattes.cnpq.br/2825186813491282)
