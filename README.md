@@ -1,12 +1,12 @@
-# Olá, tudo bem? 👋
+# E aí, como vai? 👋
 
-Meu nome é Caetano Facco da Rosa.
+Me chamo Caetano Facco da Rosa.
 
 ## 📖 Estudos
 
-- 📚 Atualmente no 2° semestre de Ciência da Computação na Universidade Federal de Santa Maria (UFSM);
-- 🎓 Técnico em Informática pelo Instituto Federal Farroupilha - Campus Júlio de Castilhos (IFFar JC);
-- 💻 Estudando com foco em desenvolvimento de software.
+- 💻 Estudando com foco em desenvolvimento de software;
+- 📚 Atualmente no 3° semestre de Ciência da Computação na Universidade Federal de Santa Maria (UFSM);
+- 🎓 Técnico em Informática pelo Instituto Federal Farroupilha - Campus Júlio de Castilhos (IFFar JC).
 
 ## 🧑‍💻 Linguagens
 
@@ -22,4 +22,5 @@ Meu nome é Caetano Facco da Rosa.
 
 ## 🌐 Links
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-caetanofdr-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caetanofdr/)
+[![Site](https://img.shields.io/badge/Site-caetanofacco.com-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://caetanofacco.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-caetanofacco-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caetanofacco/)
